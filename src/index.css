@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { color-scheme: light; }
+  html, body, #root {
+    background: theme('colors.cream');
+    color: theme('colors.ink');
+  }
+  body {
+    font-family: theme('fontFamily.sans');
+    font-weight: 600;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: theme('colors.red');
+    color: theme('colors.cream');
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex w-full items-center justify-center gap-2 border px-6 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-cream transition-colors;
+    background-color: theme('colors.red');
+    border-color: theme('colors.red');
+  }
+  .btn-primary:hover {
+    background-color: theme('colors.ink');
+    border-color: theme('colors.ink');
+  }
+  .btn-primary:disabled {
+    opacity: 0.3;
+  }
+  .btn-primary:disabled:hover {
+    background-color: theme('colors.red');
+    border-color: theme('colors.red');
+  }
+  .field {
+    @apply w-full border-0 border-b border-hairline bg-transparent px-1 py-2.5 text-base font-bold text-ink outline-none;
+  }
+  .field::placeholder {
+    color: theme('colors.ink');
+    opacity: 0.45;
+    font-weight: 700;
+  }
+  .field:focus {
+    border-color: theme('colors.ink');
+  }
+  .tab {
+    @apply flex-1 py-1 text-[10px] font-semibold uppercase tracking-widest transition-colors;
+  }
+  .tab-on {
+    background-color: theme('colors.ink');
+    color: theme('colors.cream');
+  }
+  .tab-off {
+    background-color: theme('colors.soft');
+    color: theme('colors.muted');
+  }
+  .tab-off:hover {
+    color: theme('colors.ink');
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

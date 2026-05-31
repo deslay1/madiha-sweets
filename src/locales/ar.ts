@@ -1,0 +1,26 @@
+export default {
+  brand: "Madiha's Kitchen",
+  tagline:
+    "حلويات وأطباق ليبية، تُعدّ في البيت بمالمو. اطلبي مسبقاً للاستلام.",
+  tabSweets: "حلويات",
+  tabFood: "طعام",
+  name: "الاسم",
+  phone: "الهاتف",
+  email: "البريد الإلكتروني",
+  pickupDate: "الاستلام",
+  notes: "ملاحظات (اختياري)",
+  total: "المجموع",
+  submitWa: "إرسال عبر واتساب",
+  currency: "كرونة",
+  unitPiece: "/ قطعة",
+  unitTray: "/ صينية",
+  unitPortion: "/ حصة",
+  greetingWa: "مرحباً مديحة! أودّ طلب التالي:",
+  fieldsLabel: {
+    name: "الاسم",
+    phone: "الهاتف",
+    email: "البريد",
+    date: "الاستلام",
+    notes: "ملاحظات",
+  },
+};

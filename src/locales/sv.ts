@@ -1,0 +1,26 @@
+export default {
+  brand: "Madiha's Kitchen",
+  tagline:
+    "Libyska sötsaker och rätter, lagade hemma i Malmö. Förbeställ för avhämtning.",
+  tabSweets: "Sötsaker",
+  tabFood: "Mat",
+  name: "Namn",
+  phone: "Telefon",
+  email: "E-post",
+  pickupDate: "Avhämtning",
+  notes: "Önskemål (valfritt)",
+  total: "Totalt",
+  submitWa: "Skicka via WhatsApp",
+  currency: "kr",
+  unitPiece: "/ st",
+  unitTray: "/ bricka",
+  unitPortion: "/ portion",
+  greetingWa: "Hej Madiha! Jag vill gärna beställa:",
+  fieldsLabel: {
+    name: "Namn",
+    phone: "Telefon",
+    email: "E-post",
+    date: "Avhämtning",
+    notes: "Önskemål",
+  },
+};
